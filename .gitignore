@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/app.db
+data/app.db-journal
+.idea/
+.vscode/
+.DS_Store
+eval/report.md

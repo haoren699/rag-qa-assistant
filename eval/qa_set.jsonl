@@ -1,0 +1,17 @@
+{"id": "q01", "question": "员工年假有几天？需要提前多久申请？", "gold_source": "员工手册.md", "gold_keywords": ["年假", "5 天"]}
+{"id": "q02", "question": "试用期是多久，试用期工资怎么算？", "gold_source": "员工手册.md", "gold_keywords": ["试用期", "80%"]}
+{"id": "q03", "question": "报销单笔 600 元需要谁审批？", "gold_source": "员工手册.md", "gold_keywords": ["总监"]}
+{"id": "q04", "question": "加班到 22 点以后打车能报销吗？上限多少？", "gold_source": "员工手册.md", "gold_keywords": ["打车", "80"]}
+{"id": "q05", "question": "旗舰版多少钱，包含什么功能？", "gold_source": "产品FAQ.md", "gold_keywords": ["399", "AI 销售助手"]}
+{"id": "q06", "question": "私有化部署最低多少钱，最少多少用户？", "gold_source": "产品FAQ.md", "gold_keywords": ["20 万", "50 个用户"]}
+{"id": "q07", "question": "免费试用多久，最多几个账号？", "gold_source": "产品FAQ.md", "gold_keywords": ["14 天", "20 个账号"]}
+{"id": "q08", "question": "系统数据备份保留多少天？", "gold_source": "产品FAQ.md", "gold_keywords": ["30 天"]}
+{"id": "q09", "question": "VPN 权限怎么申请？", "gold_source": "IT支持指南.md", "gold_keywords": ["OA", "审批"]}
+{"id": "q10", "question": "忘记密码怎么办，多久能处理？", "gold_source": "IT支持指南.md", "gold_keywords": ["工单", "2 小时"]}
+{"id": "q11", "question": "企业邮箱单个附件最大多少？", "gold_source": "IT支持指南.md", "gold_keywords": ["50MB"]}
+{"id": "q12", "question": "年假没休完可以顺延到什么时候？", "gold_source": "员工手册.md", "gold_keywords": ["次年 3 月 31 日"]}
+{"id": "q13", "question": "公司的股票代码是多少？", "expect_no_answer": true}
+{"id": "q14", "question": "出差住酒店最多能报多少钱一晚？", "gold_source": "员工手册.md", "gold_keywords": ["500 元/晚"]}
+{"id": "q15", "question": "报销单据最晚什么时候提交？", "gold_source": "员工手册.md", "gold_keywords": ["25 日"]}
+{"id": "q16", "question": "办公室电脑能自己装破解软件吗？", "gold_source": "IT支持指南.md", "gold_keywords": ["禁止", "盗版"]}
+{"id": "q17", "question": "入职刚满一年，能休几天年假？", "gold_source": "员工手册.md", "gold_keywords": ["5 天"]}

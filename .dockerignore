@@ -1,0 +1,10 @@
+.venv
+venv
+__pycache__
+*.pyc
+.env
+data/app.db
+eval/report.md
+.git
+.idea
+.vscode
